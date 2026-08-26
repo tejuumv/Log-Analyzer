@@ -1,0 +1,19 @@
+# secrets
+.env
+
+# virtual environment
+.venv/
+
+# DuckDB database (generated artefact — re-create with parser.py)
+logs_repository.db
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# macOS
+.DS_Store
+
+.claude
+

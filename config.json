@@ -1,0 +1,69 @@
+{
+  "applications": [
+    {
+      "name": "payment-service",
+      "version_pattern": "v(\\d+\\.\\d+\\.\\d+)",
+      "log_paths": [
+        "/Users/tejasvimalvi/Desktop/ML_and_GenAI/Log_Analyzer/mock_logs/payment-service/v1.2.3/app.log",
+        "/Users/tejasvimalvi/Desktop/ML_and_GenAI/Log_Analyzer/mock_logs/payment-service/v1.3.0/app.log"
+      ],
+      "log_glob": "mock_logs/payment-service/**/*.log"
+    },
+    {
+      "name": "auth-service",
+      "version_pattern": "v(\\d+\\.\\d+\\.\\d+)",
+      "log_paths": [
+        "/Users/tejasvimalvi/Desktop/ML_and_GenAI/Log_Analyzer/mock_logs/auth-service/v2.0.1/app.log"
+      ],
+      "log_glob": "mock_logs/auth-service/**/*.log"
+    },
+    {
+      "name": "api-gateway",
+      "version_pattern": "v(\\d+\\.\\d+\\.\\d+)",
+      "log_paths": [
+        "/Users/tejasvimalvi/Desktop/ML_and_GenAI/Log_Analyzer/mock_logs/api-gateway/v3.1.0/app.log"
+      ],
+      "log_glob": "mock_logs/api-gateway/**/*.log"
+    }
+  ],
+  "database": {
+    "path": "logs_repository.db",
+    "table_name": "logs"
+  },
+  "llm": {
+    "provider": "groq",
+    "model": "llama-3.3-70b-versatile",
+    "temperature": 0,
+    "max_tokens": 2048,
+    "_provider_options": {
+      "groq": {
+        "recommended_models": ["llama-3.3-70b-versatile", "llama-3.1-8b-instant", "mixtral-8x7b-32768", "gemma2-9b-it"],
+        "signup": "https://console.groq.com",
+        "env_var": "GROQ_API_KEY",
+        "note": "Free tier — 14,400 req/day, 30 req/min"
+      },
+      "ollama": {
+        "recommended_models": ["qwen2.5:7b", "llama3.1:8b", "mistral:7b", "deepseek-r1:7b"],
+        "signup": "https://ollama.com",
+        "env_var": null,
+        "note": "Fully local — no API key needed"
+      },
+      "gemini": {
+        "recommended_models": ["gemini-2.0-flash", "gemini-1.5-flash"],
+        "signup": "https://aistudio.google.com",
+        "env_var": "GOOGLE_API_KEY",
+        "note": "Free tier — 15 RPM, 1500 req/day"
+      },
+      "openai": {
+        "recommended_models": ["gpt-4o-mini", "gpt-4o"],
+        "signup": "https://platform.openai.com",
+        "env_var": "OPENAI_API_KEY",
+        "note": "Paid — included as fallback"
+      }
+    }
+  },
+  "parsing": {
+    "max_malformed_ratio": 0.10,
+    "batch_size": 100000
+  }
+}

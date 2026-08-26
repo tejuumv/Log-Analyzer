@@ -1,0 +1,300 @@
+<<MALFORMED_ENTRY_0>> unparseable garbage line %%%%
+2024-05-01T00:00:42.000Z [INFO] [ConfigLoader] HTTP 200 OK: GET /api/v1/products completed in 45ms
+2024-05-01T00:01:01.000Z [DEBUG] [MetricsCollector] Connection checked out from pool - 8/50 in use
+2024-05-01T00:01:23.000Z [INFO] [SessionStore] JWT token issued for user_id=3321, expires in 3600s
+2024-05-01T00:01:51.000Z [INFO] [JobScheduler] Connection pool health check passed: 12/50 connections active
+2024-05-01T00:01:53.000Z [DEBUG] [ApiGateway] Transaction BEGIN issued for order processing flow
+2024-05-01T00:02:21.000Z [INFO] [DatabasePool] User 'alice@example.com' logged in successfully from IP 192.168.0.10
+2024-05-01T00:02:25.000Z [WARN] [RequestRouter] Connection pool utilization at 85%% - approaching limit
+2024-05-01T00:02:46.000Z [ERROR] [ConfigLoader] Disk I/O error on /var/data: read timeout after 3 retries
+2024-05-01T00:03:03.000Z [INFO] [JobScheduler] Connection pool health check passed: 12/50 connections active
+2024-05-01T00:03:07.000Z [INFO] [PaymentProcessor] HTTP 200 OK: GET /api/v1/products completed in 45ms
+2024-05-01T00:03:25.000Z [DEBUG] [ConfigLoader] Thread pool queue depth: 4 pending tasks
+2024-05-01T00:03:32.000Z [INFO] [ApiGateway] API request received: POST /api/v2/checkout from client_id=frontend
+2024-05-01T00:03:40.000Z [CRITICAL] [CacheManager] Database corruption detected on table 'orders' - rolling back
+2024-05-01T00:03:52.000Z [ERROR] [RequestRouter] Token refresh rejected: refresh token expired for session abc123
+2024-05-01T00:04:02.000Z [DEBUG] [ConfigLoader] Serialized response payload: 2.1KB for endpoint /api/products
+2024-05-01T00:04:12.000Z [INFO] [HealthChecker] REST API rate limiter configured: 1000 req/min per IP
+2024-05-01T00:04:26.000Z [INFO] [ConfigLoader] API request received: POST /api/v2/checkout from client_id=frontend
+<<MALFORMED_ENTRY_18>> unparseable garbage line %%%%
+2024-05-01T00:05:03.000Z [DEBUG] [JobScheduler] Thread pool queue depth: 4 pending tasks
+2024-05-01T00:05:25.000Z [WARN] [AuthManager] CPU sustained above 70%% for last 5 minutes
+2024-05-01T00:05:33.000Z [INFO] [RequestRouter] REST API rate limiter configured: 1000 req/min per IP
+2024-05-01T00:05:51.000Z [INFO] [DatabasePool] Memory usage: heap 430MB / 2048MB, non-heap 120MB
+2024-05-01T00:05:57.000Z [WARN] [TokenValidator] CPU sustained above 70%% for last 5 minutes
+2024-05-01T00:05:58.000Z [INFO] [ConfigLoader] HTTP connection pool warmed up: 20 persistent connections established
+2024-05-01T00:06:27.000Z [CRITICAL] [PaymentProcessor] Brute-force lockout triggered: 500 failed login attempts in 60s from 192.168.1.1
+2024-05-01T00:06:29.000Z [ERROR] [MetricsCollector] Failed to connect to replica database after 3 retries
+2024-05-01T00:06:43.000Z [INFO] [CacheManager] OAuth2 authorization granted for client_id=mobile_app_v3
+2024-05-01T00:06:55.000Z [INFO] [ConfigLoader] User 'alice@example.com' logged in successfully from IP 192.168.0.10
+2024-05-01T00:06:57.000Z [ERROR] [HealthChecker] Invalid JWT token: signature verification failed for user session
+2024-05-01T00:07:03.000Z [INFO] [HealthChecker] Database connection pool initialized with 50 max connections
+2024-05-01T00:07:08.000Z [INFO] [ApiGateway] Config reload triggered - 3 new settings applied
+2024-05-01T00:07:13.000Z [INFO] [JobScheduler] API request received: POST /api/v2/checkout from client_id=frontend
+2024-05-01T00:07:36.000Z [WARN] [SessionStore] Memory usage at 78%% - approaching configured threshold of 80%%
+2024-05-01T00:07:38.000Z [ERROR] [HealthChecker] Memory allocation failed: requested 512MB but only 128MB available
+2024-05-01T00:07:51.000Z [DEBUG] [AuthManager] Processing request_id=abc-9281 through middleware chain
+2024-05-01T00:08:10.000Z [CRITICAL] [HealthChecker] Database corruption detected on table 'orders' - rolling back
+2024-05-01T00:08:31.000Z [INFO] [AuthManager] CPU utilization nominal: 22%% over last 60 seconds
+2024-05-01T00:08:50.000Z [WARN] [ApiGateway] Permission check bypassed for deprecated /legacy/auth endpoint
+2024-05-01T00:08:55.000Z [INFO] [CacheManager] Cache eviction completed: 1204 expired entries removed
+2024-05-01T00:09:03.000Z [DEBUG] [ApiGateway] Serialized response payload: 2.1KB for endpoint /api/products
+2024-05-01T00:09:25.000Z [INFO] [AuthManager] OAuth2 authorization granted for client_id=mobile_app_v3
+2024-05-01T00:09:44.000Z [DEBUG] [AuthManager] Serialized response payload: 2.1KB for endpoint /api/products
+2024-05-01T00:09:59.000Z [DEBUG] [RequestRouter] Serialized response payload: 2.1KB for endpoint /api/products
+2024-05-01T00:10:06.000Z [INFO] [DatabasePool] Memory usage: heap 430MB / 2048MB, non-heap 120MB
+2024-05-01T00:10:20.000Z [INFO] [PaymentProcessor] Feature flag 'new_checkout_flow' enabled for 10%% of traffic
+2024-05-01T00:10:23.000Z [DEBUG] [ApiGateway] Executing prepared statement: SELECT id, name FROM users WHERE email=?
+2024-05-01T00:10:49.000Z [INFO] [DatabasePool] Service startup complete - all health checks passed
+2024-05-01T00:10:52.000Z [CRITICAL] [JobScheduler] Brute-force lockout triggered: 500 failed login attempts in 60s from 192.168.1.1
+2024-05-01T00:11:17.000Z [INFO] [DatabasePool] Replica sync completed - 0 seconds lag behind primary
+2024-05-01T00:11:19.000Z [ERROR] [ConfigLoader] Gateway timeout: no response from auth-service within SLA threshold
+2024-05-01T00:11:22.000Z [INFO] [JobScheduler] CPU utilization nominal: 22%% over last 60 seconds
+<<MALFORMED_ENTRY_52>> unparseable garbage line %%%%
+2024-05-01T00:12:12.000Z [INFO] [HealthChecker] JWT token issued for user_id=3321, expires in 3600s
+2024-05-01T00:12:23.000Z [INFO] [HealthChecker] Service startup complete - all health checks passed
+2024-05-01T00:12:53.000Z [INFO] [CacheManager] Memory usage: heap 430MB / 2048MB, non-heap 120MB
+2024-05-01T00:13:00.000Z [INFO] [JobScheduler] OAuth2 authorization granted for client_id=mobile_app_v3
+2024-05-01T00:13:16.000Z [ERROR] [HealthChecker] Heap dump triggered: used heap 1.8GB / max 2.0GB
+2024-05-01T00:13:19.000Z [INFO] [AuthManager] Password reset email dispatched to user john@company.com
+2024-05-01T00:13:26.000Z [ERROR] [SessionStore] Failed to connect to replica database after 3 retries
+2024-05-01T00:13:56.000Z [INFO] [AuthManager] SQL migration v20240501_001 applied successfully in 340ms
+2024-05-01T00:14:11.000Z [WARN] [SessionStore] Multiple failed login attempts (3) for user 'admin@company.com'
+2024-05-01T00:14:18.000Z [INFO] [HealthChecker] OAuth2 authorization granted for client_id=mobile_app_v3
+2024-05-01T00:14:48.000Z [INFO] [MetricsCollector] Memory usage: heap 430MB / 2048MB, non-heap 120MB
+2024-05-01T00:15:16.000Z [INFO] [ApiGateway] Application version v1.2.3 initialized successfully
+2024-05-01T00:15:18.000Z [INFO] [HealthChecker] Batch job 'daily_report' completed in 12.4 seconds
+2024-05-01T00:15:29.000Z [ERROR] [SessionStore] Permission denied: user 'analyst' lacks WRITE access to /admin/reports
+2024-05-01T00:15:32.000Z [WARN] [TokenValidator] REST response time degraded: /api/checkout avg 1800ms (threshold: 1000ms)
+2024-05-01T00:15:59.000Z [INFO] [AuthManager] Memory usage: heap 430MB / 2048MB, non-heap 120MB
+2024-05-01T00:16:26.000Z [WARN] [ConfigLoader] Memory usage at 78%% - approaching configured threshold of 80%%
+2024-05-01T00:16:42.000Z [INFO] [ApiGateway] User 'alice@example.com' logged in successfully from IP 192.168.0.10
+2024-05-01T00:16:47.000Z [INFO] [MetricsCollector] SQL migration v20240501_001 applied successfully in 340ms
+2024-05-01T00:17:07.000Z [INFO] [MetricsCollector] JWT token issued for user_id=3321, expires in 3600s
+2024-05-01T00:17:24.000Z [INFO] [AuthManager] CPU utilization nominal: 22%% over last 60 seconds
+2024-05-01T00:17:52.000Z [ERROR] [SessionStore] Heap dump triggered: used heap 1.8GB / max 2.0GB
+2024-05-01T00:18:01.000Z [INFO] [CacheManager] REST API rate limiter configured: 1000 req/min per IP
+2024-05-01T00:18:29.000Z [ERROR] [AuthManager] Disk I/O error on /var/data: read timeout after 3 retries
+2024-05-01T00:18:39.000Z [INFO] [HealthChecker] User 'alice@example.com' logged in successfully from IP 192.168.0.10
+2024-05-01T00:18:44.000Z [DEBUG] [RequestRouter] Cache hit for key 'product:catalog:page:3'
+2024-05-01T00:18:51.000Z [WARN] [RequestRouter] JWT token expiring in 300 seconds for session user_id=4821
+2024-05-01T00:18:53.000Z [INFO] [DatabasePool] Feature flag 'new_checkout_flow' enabled for 10%% of traffic
+2024-05-01T00:18:56.000Z [ERROR] [ConfigLoader] Login failed for user 'john.doe@example.com' - account locked
+2024-05-01T00:19:23.000Z [INFO] [JobScheduler] API request received: POST /api/v2/checkout from client_id=frontend
+2024-05-01T00:19:34.000Z [INFO] [TokenValidator] Service startup complete - all health checks passed
+2024-05-01T00:19:58.000Z [WARN] [CacheManager] Replica lag is 8.2 seconds behind primary database
+2024-05-01T00:20:17.000Z [INFO] [ApiGateway] Service startup complete - all health checks passed
+2024-05-01T00:20:27.000Z [INFO] [JobScheduler] User 'alice@example.com' logged in successfully from IP 192.168.0.10
+2024-05-01T00:20:35.000Z [CRITICAL] [ApiGateway] FATAL: Cannot acquire database connection - connection pool exhausted
+2024-05-01T00:20:53.000Z [INFO] [RequestRouter] Password reset email dispatched to user john@company.com
+2024-05-01T00:21:13.000Z [INFO] [HealthChecker] User 'alice@example.com' logged in successfully from IP 192.168.0.10
+2024-05-01T00:21:34.000Z [WARN] [ConfigLoader] Permission check bypassed for deprecated /legacy/auth endpoint
+2024-05-01T00:22:00.000Z [ERROR] [AuthManager] OAuth token exchange failed: authorization code already consumed
+2024-05-01T00:22:21.000Z [INFO] [CacheManager] User 'alice@example.com' logged in successfully from IP 192.168.0.10
+2024-05-01T00:22:48.000Z [DEBUG] [RequestRouter] Query plan cache hit for statement hash 0xABCD1234
+2024-05-01T00:23:01.000Z [ERROR] [MetricsCollector] Connection pool timeout after 5000ms - no idle connections available
+2024-05-01T00:23:23.000Z [INFO] [ApiGateway] REST API rate limiter configured: 1000 req/min per IP
+2024-05-01T00:23:42.000Z [WARN] [MetricsCollector] API gateway retry #2 for request to payment-processor service
+2024-05-01T00:23:50.000Z [INFO] [TokenValidator] Replica sync completed - 0 seconds lag behind primary
+2024-05-01T00:24:17.000Z [INFO] [DatabasePool] OAuth2 authorization granted for client_id=mobile_app_v3
+2024-05-01T00:24:45.000Z [ERROR] [PaymentProcessor] Disk I/O error on /var/data: read timeout after 3 retries
+2024-05-01T00:24:49.000Z [INFO] [AuthManager] Memory usage: heap 430MB / 2048MB, non-heap 120MB
+2024-05-01T00:24:52.000Z [DEBUG] [DatabasePool] Session store lookup for session_id=xyz-0012 completed in 1ms
+2024-05-01T00:25:08.000Z [ERROR] [AuthManager] Memory allocation failed: requested 512MB but only 128MB available
+2024-05-01T00:25:13.000Z [ERROR] [HealthChecker] HTTP 502 Bad Gateway: upstream service payment-processor not responding
+2024-05-01T00:25:29.000Z [ERROR] [HealthChecker] Token refresh rejected: refresh token expired for session abc123
+2024-05-01T00:25:39.000Z [DEBUG] [PaymentProcessor] Query plan cache hit for statement hash 0xABCD1234
+2024-05-01T00:26:06.000Z [INFO] [RequestRouter] HTTP 200 OK: GET /api/v1/products completed in 45ms
+2024-05-01T00:26:17.000Z [INFO] [PaymentProcessor] SQL migration v20240501_001 applied successfully in 340ms
+2024-05-01T00:26:31.000Z [INFO] [ApiGateway] CPU utilization nominal: 22%% over last 60 seconds
+2024-05-01T00:26:56.000Z [WARN] [TokenValidator] API gateway retry #2 for request to payment-processor service
+2024-05-01T00:27:15.000Z [INFO] [MetricsCollector] Memory usage: heap 430MB / 2048MB, non-heap 120MB
+2024-05-01T00:27:17.000Z [INFO] [HealthChecker] Batch job 'daily_report' completed in 12.4 seconds
+2024-05-01T00:27:18.000Z [INFO] [RequestRouter] CPU utilization nominal: 22%% over last 60 seconds
+2024-05-01T00:27:24.000Z [DEBUG] [ApiGateway] Cache hit for key 'product:catalog:page:3'
+2024-05-01T00:27:38.000Z [WARN] [CacheManager] Memory usage at 78%% - approaching configured threshold of 80%%
+2024-05-01T00:28:06.000Z [CRITICAL] [SessionStore] FATAL: JWT signing key rotation failed - all auth tokens invalidated
+2024-05-01T00:28:07.000Z [DEBUG] [AuthManager] Transaction BEGIN issued for order processing flow
+2024-05-01T00:28:22.000Z [WARN] [SessionStore] JWT token expiring in 300 seconds for session user_id=4821
+2024-05-01T00:28:39.000Z [INFO] [SessionStore] SQL migration v20240501_001 applied successfully in 340ms
+2024-05-01T00:29:04.000Z [DEBUG] [ApiGateway] Connection checked out from pool - 8/50 in use
+2024-05-01T00:29:27.000Z [WARN] [DatabasePool] Memory usage at 78%% - approaching configured threshold of 80%%
+2024-05-01T00:29:49.000Z [ERROR] [MetricsCollector] Connection pool timeout after 5000ms - no idle connections available
+2024-05-01T00:30:16.000Z [INFO] [CacheManager] JWT token issued for user_id=3321, expires in 3600s
+2024-05-01T00:30:39.000Z [WARN] [ConfigLoader] API gateway retry #2 for request to payment-processor service
+2024-05-01T00:30:42.000Z [INFO] [ConfigLoader] Password reset email dispatched to user john@company.com
+2024-05-01T00:30:48.000Z [WARN] [DatabasePool] Disk usage at 92%% on /var/log partition
+2024-05-01T00:30:53.000Z [ERROR] [AuthManager] Request timeout after 10000ms calling downstream API /api/v2/checkout
+2024-05-01T00:31:17.000Z [INFO] [MetricsCollector] API request received: POST /api/v2/checkout from client_id=frontend
+2024-05-01T00:31:29.000Z [INFO] [HealthChecker] OAuth2 authorization granted for client_id=mobile_app_v3
+2024-05-01T00:31:52.000Z [WARN] [JobScheduler] Replica lag is 8.2 seconds behind primary database
+2024-05-01T00:32:20.000Z [INFO] [RequestRouter] Config reload triggered - 3 new settings applied
+2024-05-01T00:32:28.000Z [INFO] [JobScheduler] Batch job 'daily_report' completed in 12.4 seconds
+<<MALFORMED_ENTRY_132>> unparseable garbage line %%%%
+2024-05-01T00:33:13.000Z [DEBUG] [RequestRouter] Query plan cache hit for statement hash 0xABCD1234
+2024-05-01T00:33:33.000Z [INFO] [DatabasePool] JWT token issued for user_id=3321, expires in 3600s
+2024-05-01T00:33:48.000Z [CRITICAL] [MetricsCollector] SQL execution timeout after 30000ms on query: SELECT * FROM transactions
+2024-05-01T00:33:59.000Z [INFO] [DatabasePool] HTTP connection pool warmed up: 20 persistent connections established
+2024-05-01T00:34:01.000Z [INFO] [SessionStore] Database connection pool initialized with 50 max connections
+2024-05-01T00:34:09.000Z [INFO] [HealthChecker] JWT token issued for user_id=3321, expires in 3600s
+2024-05-01T00:34:39.000Z [WARN] [MetricsCollector] Disk usage at 92%% on /var/log partition
+2024-05-01T00:35:06.000Z [WARN] [HealthChecker] Replica lag is 8.2 seconds behind primary database
+2024-05-01T00:35:08.000Z [INFO] [TokenValidator] Replica sync completed - 0 seconds lag behind primary
+2024-05-01T00:35:36.000Z [INFO] [RequestRouter] Batch job 'daily_report' completed in 12.4 seconds
+2024-05-01T00:35:53.000Z [ERROR] [PaymentProcessor] REST call to inventory-service returned 500 Internal Server Error
+2024-05-01T00:35:59.000Z [WARN] [HealthChecker] Disk usage at 92%% on /var/log partition
+2024-05-01T00:36:19.000Z [CRITICAL] [SessionStore] FATAL: JWT signing key rotation failed - all auth tokens invalidated
+2024-05-01T00:36:42.000Z [WARN] [RequestRouter] Disk usage at 92%% on /var/log partition
+2024-05-01T00:36:43.000Z [ERROR] [ConfigLoader] Login failed for user 'john.doe@example.com' - account locked
+2024-05-01T00:37:06.000Z [INFO] [SessionStore] SQL migration v20240501_001 applied successfully in 340ms
+2024-05-01T00:37:15.000Z [INFO] [PaymentProcessor] Config reload triggered - 3 new settings applied
+2024-05-01T00:37:37.000Z [ERROR] [RequestRouter] HTTP 502 Bad Gateway: upstream service payment-processor not responding
+2024-05-01T00:37:53.000Z [INFO] [JobScheduler] SQL migration v20240501_001 applied successfully in 340ms
+2024-05-01T00:37:56.000Z [INFO] [AuthManager] Application version v1.2.3 initialized successfully
+2024-05-01T00:38:17.000Z [ERROR] [CacheManager] SQL error: deadlock detected on table 'payments', transaction rolled back
+2024-05-01T00:38:32.000Z [INFO] [ConfigLoader] Connection pool health check passed: 12/50 connections active
+2024-05-01T00:38:34.000Z [INFO] [HealthChecker] Memory usage: heap 430MB / 2048MB, non-heap 120MB
+2024-05-01T00:38:50.000Z [WARN] [AuthManager] Memory usage at 78%% - approaching configured threshold of 80%%
+2024-05-01T00:39:15.000Z [CRITICAL] [ConfigLoader] OutOfMemoryError: Java heap space exhausted, killing process
+2024-05-01T00:39:26.000Z [INFO] [ApiGateway] HTTP connection pool warmed up: 20 persistent connections established
+2024-05-01T00:39:36.000Z [INFO] [AuthManager] API request received: POST /api/v2/checkout from client_id=frontend
+2024-05-01T00:39:51.000Z [ERROR] [ConfigLoader] OAuth token exchange failed: authorization code already consumed
+2024-05-01T00:40:02.000Z [INFO] [RequestRouter] Feature flag 'new_checkout_flow' enabled for 10%% of traffic
+2024-05-01T00:40:25.000Z [INFO] [AuthManager] SQL migration v20240501_001 applied successfully in 340ms
+2024-05-01T00:40:40.000Z [WARN] [ConfigLoader] Replica lag is 8.2 seconds behind primary database
+2024-05-01T00:41:04.000Z [INFO] [HealthChecker] CPU utilization nominal: 22%% over last 60 seconds
+2024-05-01T00:41:09.000Z [WARN] [AuthManager] HTTP keep-alive connection pool shrinking: 45 idle connections closed
+2024-05-01T00:41:21.000Z [DEBUG] [TokenValidator] Serialized response payload: 2.1KB for endpoint /api/products
+2024-05-01T00:41:48.000Z [INFO] [SessionStore] SQL migration v20240501_001 applied successfully in 340ms
+2024-05-01T00:42:05.000Z [WARN] [AuthManager] Slow query detected (2340ms): SELECT * FROM audit_logs WHERE created_at > '2024-01-01'
+2024-05-01T00:42:14.000Z [DEBUG] [RequestRouter] Processing request_id=abc-9281 through middleware chain
+2024-05-01T00:42:19.000Z [CRITICAL] [ApiGateway] Database corruption detected on table 'orders' - rolling back
+2024-05-01T00:42:21.000Z [WARN] [RequestRouter] Disk usage at 92%% on /var/log partition
+2024-05-01T00:42:39.000Z [DEBUG] [HealthChecker] Cache hit for key 'product:catalog:page:3'
+2024-05-01T00:42:57.000Z [INFO] [DatabasePool] HTTP connection pool warmed up: 20 persistent connections established
+2024-05-01T00:43:21.000Z [INFO] [HealthChecker] Replica sync completed - 0 seconds lag behind primary
+2024-05-01T00:43:34.000Z [INFO] [PaymentProcessor] API request received: POST /api/v2/checkout from client_id=frontend
+2024-05-01T00:44:01.000Z [ERROR] [JobScheduler] Request timeout after 10000ms calling downstream API /api/v2/checkout
+2024-05-01T00:44:25.000Z [DEBUG] [PaymentProcessor] Session store lookup for session_id=xyz-0012 completed in 1ms
+2024-05-01T00:44:43.000Z [INFO] [SessionStore] Database connection pool initialized with 50 max connections
+2024-05-01T00:45:06.000Z [INFO] [CacheManager] HTTP 200 OK: GET /api/v1/products completed in 45ms
+2024-05-01T00:45:23.000Z [INFO] [JobScheduler] SQL migration v20240501_001 applied successfully in 340ms
+2024-05-01T00:45:31.000Z [INFO] [ConfigLoader] JWT token issued for user_id=3321, expires in 3600s
+2024-05-01T00:45:49.000Z [INFO] [DatabasePool] Application version v1.2.3 initialized successfully
+2024-05-01T00:46:02.000Z [INFO] [MetricsCollector] Replica sync completed - 0 seconds lag behind primary
+2024-05-01T00:46:13.000Z [CRITICAL] [RequestRouter] FATAL: Cannot acquire database connection - connection pool exhausted
+2024-05-01T00:46:24.000Z [ERROR] [ApiGateway] Database connection dropped unexpectedly, reconnecting...
+2024-05-01T00:46:53.000Z [ERROR] [DatabasePool] Gateway timeout: no response from auth-service within SLA threshold
+2024-05-01T00:47:08.000Z [DEBUG] [MetricsCollector] Executing prepared statement: SELECT id, name FROM users WHERE email=?
+2024-05-01T00:47:27.000Z [WARN] [DatabasePool] SQL WARNING: missing index on 'user_id' column causing full table scan
+2024-05-01T00:47:37.000Z [CRITICAL] [MetricsCollector] Brute-force lockout triggered: 500 failed login attempts in 60s from 192.168.1.1
+2024-05-01T00:47:41.000Z [WARN] [CacheManager] JWT token expiring in 300 seconds for session user_id=4821
+2024-05-01T00:47:54.000Z [WARN] [SessionStore] CPU sustained above 70%% for last 5 minutes
+2024-05-01T00:48:04.000Z [INFO] [SessionStore] SQL migration v20240501_001 applied successfully in 340ms
+2024-05-01T00:48:17.000Z [DEBUG] [HealthChecker] Query plan cache hit for statement hash 0xABCD1234
+2024-05-01T00:48:22.000Z [INFO] [DatabasePool] Database connection pool initialized with 50 max connections
+2024-05-01T00:48:29.000Z [INFO] [HealthChecker] User 'alice@example.com' logged in successfully from IP 192.168.0.10
+<<MALFORMED_ENTRY_196>> unparseable garbage line %%%%
+2024-05-01T00:48:54.000Z [INFO] [MetricsCollector] User 'alice@example.com' logged in successfully from IP 192.168.0.10
+2024-05-01T00:49:04.000Z [INFO] [CacheManager] Service startup complete - all health checks passed
+2024-05-01T00:49:25.000Z [INFO] [AuthManager] REST API rate limiter configured: 1000 req/min per IP
+2024-05-01T00:49:55.000Z [CRITICAL] [ConfigLoader] CPU usage at 99.8%%, system unresponsive
+2024-05-01T00:50:08.000Z [ERROR] [CacheManager] DuplicateKeyException on INSERT into orders table for order_id=99812
+2024-05-01T00:50:30.000Z [INFO] [RequestRouter] Config reload triggered - 3 new settings applied
+2024-05-01T00:50:59.000Z [ERROR] [DatabasePool] Failed to connect to replica database after 3 retries
+2024-05-01T00:51:26.000Z [INFO] [TokenValidator] CPU utilization nominal: 22%% over last 60 seconds
+2024-05-01T00:51:53.000Z [ERROR] [AuthManager] Connection pool timeout after 5000ms - no idle connections available
+2024-05-01T00:52:00.000Z [INFO] [RequestRouter] HTTP connection pool warmed up: 20 persistent connections established
+2024-05-01T00:52:20.000Z [DEBUG] [TokenValidator] Thread pool queue depth: 4 pending tasks
+2024-05-01T00:52:41.000Z [INFO] [AuthManager] JWT token issued for user_id=3321, expires in 3600s
+2024-05-01T00:52:57.000Z [WARN] [PaymentProcessor] Disk usage at 92%% on /var/log partition
+2024-05-01T00:53:08.000Z [INFO] [PaymentProcessor] Scheduled maintenance window starting in 15 minutes
+2024-05-01T00:53:21.000Z [INFO] [SessionStore] SQL migration v20240501_001 applied successfully in 340ms
+2024-05-01T00:53:29.000Z [INFO] [JobScheduler] Application version v1.2.3 initialized successfully
+2024-05-01T00:53:39.000Z [DEBUG] [ApiGateway] Executing prepared statement: SELECT id, name FROM users WHERE email=?
+2024-05-01T00:53:53.000Z [INFO] [MetricsCollector] REST API rate limiter configured: 1000 req/min per IP
+2024-05-01T00:53:55.000Z [DEBUG] [JobScheduler] Serialized response payload: 2.1KB for endpoint /api/products
+2024-05-01T00:54:18.000Z [INFO] [AuthManager] JWT token issued for user_id=3321, expires in 3600s
+2024-05-01T00:54:22.000Z [INFO] [AuthManager] HTTP connection pool warmed up: 20 persistent connections established
+2024-05-01T00:54:44.000Z [ERROR] [PaymentProcessor] Heap dump triggered: used heap 1.8GB / max 2.0GB
+2024-05-01T00:55:03.000Z [INFO] [TokenValidator] Scheduled maintenance window starting in 15 minutes
+<<MALFORMED_ENTRY_220>> unparseable garbage line %%%%
+2024-05-01T00:55:27.000Z [ERROR] [PaymentProcessor] Memory allocation failed: requested 512MB but only 128MB available
+2024-05-01T00:55:48.000Z [INFO] [DatabasePool] SQL migration v20240501_001 applied successfully in 340ms
+2024-05-01T00:55:57.000Z [INFO] [TokenValidator] OAuth2 authorization granted for client_id=mobile_app_v3
+2024-05-01T00:56:26.000Z [DEBUG] [TokenValidator] Session store lookup for session_id=xyz-0012 completed in 1ms
+2024-05-01T00:56:33.000Z [INFO] [HealthChecker] HTTP connection pool warmed up: 20 persistent connections established
+2024-05-01T00:56:42.000Z [DEBUG] [HealthChecker] Executing prepared statement: SELECT id, name FROM users WHERE email=?
+2024-05-01T00:56:58.000Z [ERROR] [ConfigLoader] Request timeout after 10000ms calling downstream API /api/v2/checkout
+2024-05-01T00:57:04.000Z [INFO] [RequestRouter] Config reload triggered - 3 new settings applied
+2024-05-01T00:57:34.000Z [INFO] [RequestRouter] Batch job 'daily_report' completed in 12.4 seconds
+2024-05-01T00:57:57.000Z [INFO] [MetricsCollector] Batch job 'daily_report' completed in 12.4 seconds
+2024-05-01T00:58:22.000Z [INFO] [RequestRouter] CPU utilization nominal: 22%% over last 60 seconds
+2024-05-01T00:58:24.000Z [WARN] [HealthChecker] Multiple failed login attempts (3) for user 'admin@company.com'
+2024-05-01T00:58:44.000Z [ERROR] [ConfigLoader] HTTP client error: connection refused on host db-replica-2.internal:5432
+2024-05-01T00:59:09.000Z [INFO] [TokenValidator] Batch job 'daily_report' completed in 12.4 seconds
+2024-05-01T00:59:35.000Z [INFO] [CacheManager] Database connection pool initialized with 50 max connections
+2024-05-01T00:59:47.000Z [ERROR] [RequestRouter] Invalid JWT token: signature verification failed for user session
+2024-05-01T01:00:06.000Z [CRITICAL] [MetricsCollector] FATAL: Cannot acquire database connection - connection pool exhausted
+2024-05-01T01:00:12.000Z [INFO] [MetricsCollector] Cache eviction completed: 1204 expired entries removed
+2024-05-01T01:00:17.000Z [INFO] [AuthManager] Config reload triggered - 3 new settings applied
+2024-05-01T01:00:41.000Z [WARN] [CacheManager] CPU sustained above 70%% for last 5 minutes
+2024-05-01T01:00:44.000Z [WARN] [TokenValidator] CPU sustained above 70%% for last 5 minutes
+2024-05-01T01:01:14.000Z [INFO] [JobScheduler] Config reload triggered - 3 new settings applied
+2024-05-01T01:01:38.000Z [INFO] [JobScheduler] REST API rate limiter configured: 1000 req/min per IP
+2024-05-01T01:01:58.000Z [INFO] [SessionStore] SQL migration v20240501_001 applied successfully in 340ms
+2024-05-01T01:02:04.000Z [INFO] [TokenValidator] Replica sync completed - 0 seconds lag behind primary
+2024-05-01T01:02:29.000Z [INFO] [TokenValidator] SQL migration v20240501_001 applied successfully in 340ms
+2024-05-01T01:02:56.000Z [DEBUG] [AuthManager] Cache hit for key 'product:catalog:page:3'
+2024-05-01T01:03:07.000Z [CRITICAL] [RequestRouter] Replica failover failed: primary database unreachable for 120s
+2024-05-01T01:03:36.000Z [WARN] [PaymentProcessor] REST response time degraded: /api/checkout avg 1800ms (threshold: 1000ms)
+2024-05-01T01:03:37.000Z [INFO] [PaymentProcessor] Connection pool health check passed: 12/50 connections active
+2024-05-01T01:04:03.000Z [INFO] [RequestRouter] Replica sync completed - 0 seconds lag behind primary
+2024-05-01T01:04:27.000Z [INFO] [DatabasePool] Password reset email dispatched to user john@company.com
+2024-05-01T01:04:43.000Z [INFO] [ApiGateway] HTTP connection pool warmed up: 20 persistent connections established
+2024-05-01T01:04:59.000Z [DEBUG] [JobScheduler] Session store lookup for session_id=xyz-0012 completed in 1ms
+2024-05-01T01:05:15.000Z [DEBUG] [TokenValidator] Connection checked out from pool - 8/50 in use
+2024-05-01T01:05:38.000Z [WARN] [RequestRouter] Replica lag is 8.2 seconds behind primary database
+2024-05-01T01:06:05.000Z [ERROR] [SessionStore] Login failed for user 'john.doe@example.com' - account locked
+2024-05-01T01:06:25.000Z [CRITICAL] [DatabasePool] Brute-force lockout triggered: 500 failed login attempts in 60s from 192.168.1.1
+2024-05-01T01:06:55.000Z [CRITICAL] [PaymentProcessor] Database corruption detected on table 'orders' - rolling back
+2024-05-01T01:07:06.000Z [ERROR] [CacheManager] DuplicateKeyException on INSERT into orders table for order_id=99812
+2024-05-01T01:07:36.000Z [INFO] [PaymentProcessor] Feature flag 'new_checkout_flow' enabled for 10%% of traffic
+2024-05-01T01:08:05.000Z [INFO] [ApiGateway] Feature flag 'new_checkout_flow' enabled for 10%% of traffic
+2024-05-01T01:08:13.000Z [ERROR] [RequestRouter] Gateway timeout: no response from auth-service within SLA threshold
+2024-05-01T01:08:17.000Z [INFO] [SessionStore] HTTP connection pool warmed up: 20 persistent connections established
+2024-05-01T01:08:40.000Z [INFO] [DatabasePool] SQL migration v20240501_001 applied successfully in 340ms
+2024-05-01T01:08:45.000Z [DEBUG] [JobScheduler] Executing prepared statement: SELECT id, name FROM users WHERE email=?
+2024-05-01T01:09:11.000Z [INFO] [SessionStore] REST API rate limiter configured: 1000 req/min per IP
+<<MALFORMED_ENTRY_268>> unparseable garbage line %%%%
+2024-05-01T01:09:50.000Z [WARN] [RequestRouter] REST response time degraded: /api/checkout avg 1800ms (threshold: 1000ms)
+2024-05-01T01:09:54.000Z [ERROR] [ApiGateway] Gateway timeout: no response from auth-service within SLA threshold
+2024-05-01T01:10:06.000Z [ERROR] [PaymentProcessor] Login failed for user 'john.doe@example.com' - account locked
+2024-05-01T01:10:15.000Z [INFO] [ApiGateway] Scheduled maintenance window starting in 15 minutes
+2024-05-01T01:10:37.000Z [INFO] [TokenValidator] Config reload triggered - 3 new settings applied
+2024-05-01T01:10:47.000Z [INFO] [SessionStore] Scheduled maintenance window starting in 15 minutes
+2024-05-01T01:11:16.000Z [WARN] [HealthChecker] API gateway retry #2 for request to payment-processor service
+2024-05-01T01:11:31.000Z [DEBUG] [HealthChecker] Processing request_id=abc-9281 through middleware chain
+2024-05-01T01:11:55.000Z [INFO] [RequestRouter] Scheduled maintenance window starting in 15 minutes
+2024-05-01T01:11:59.000Z [DEBUG] [JobScheduler] Transaction BEGIN issued for order processing flow
+2024-05-01T01:12:02.000Z [DEBUG] [JobScheduler] Session store lookup for session_id=xyz-0012 completed in 1ms
+2024-05-01T01:12:06.000Z [INFO] [PaymentProcessor] User 'alice@example.com' logged in successfully from IP 192.168.0.10
+2024-05-01T01:12:14.000Z [INFO] [PaymentProcessor] Memory usage: heap 430MB / 2048MB, non-heap 120MB
+2024-05-01T01:12:29.000Z [CRITICAL] [DatabasePool] Brute-force lockout triggered: 500 failed login attempts in 60s from 192.168.1.1
+2024-05-01T01:12:50.000Z [INFO] [ConfigLoader] Password reset email dispatched to user john@company.com
+2024-05-01T01:13:18.000Z [WARN] [RequestRouter] HTTP 429 Too Many Requests from client IP 10.0.0.42 - rate limit enforced
+2024-05-01T01:13:48.000Z [INFO] [AuthManager] Feature flag 'new_checkout_flow' enabled for 10%% of traffic
+2024-05-01T01:14:08.000Z [WARN] [PaymentProcessor] Replica lag is 8.2 seconds behind primary database
+2024-05-01T01:14:29.000Z [CRITICAL] [RequestRouter] FATAL: Cannot acquire database connection - connection pool exhausted
+2024-05-01T01:14:44.000Z [INFO] [TokenValidator] API request received: POST /api/v2/checkout from client_id=frontend
+2024-05-01T01:14:55.000Z [WARN] [TokenValidator] SQL WARNING: missing index on 'user_id' column causing full table scan
+2024-05-01T01:15:14.000Z [INFO] [RequestRouter] REST API rate limiter configured: 1000 req/min per IP
+2024-05-01T01:15:29.000Z [ERROR] [ConfigLoader] Connection pool timeout after 5000ms - no idle connections available
+2024-05-01T01:15:31.000Z [INFO] [SessionStore] JWT token issued for user_id=3321, expires in 3600s
+2024-05-01T01:15:38.000Z [ERROR] [TokenValidator] REST call to inventory-service returned 500 Internal Server Error
+<<MALFORMED_ENTRY_294>> unparseable garbage line %%%%
+2024-05-01T01:16:18.000Z [DEBUG] [PaymentProcessor] Executing prepared statement: SELECT id, name FROM users WHERE email=?
+2024-05-01T01:16:21.000Z [INFO] [DatabasePool] Password reset email dispatched to user john@company.com
+2024-05-01T01:16:36.000Z [ERROR] [ConfigLoader] Gateway timeout: no response from auth-service within SLA threshold
+2024-05-01T01:16:42.000Z [ERROR] [RequestRouter] Failed to connect to replica database after 3 retries
+2024-05-01T01:16:44.000Z [INFO] [RequestRouter] User 'alice@example.com' logged in successfully from IP 192.168.0.10
